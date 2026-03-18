@@ -1,0 +1,26 @@
+[
+  {
+    "journey": "onboarding",
+    "users": 1000,
+    "completion_rate": 0.52,
+    "dropoff_rate": 0.48,
+    "support_tickets": 61,
+    "sentiment": 0.41
+  },
+  {
+    "journey": "checkout",
+    "users": 800,
+    "completion_rate": 0.63,
+    "dropoff_rate": 0.37,
+    "support_tickets": 34,
+    "sentiment": 0.58
+  },
+  {
+    "journey": "search",
+    "users": 1200,
+    "completion_rate": 0.71,
+    "dropoff_rate": 0.29,
+    "support_tickets": 18,
+    "sentiment": 0.69
+  }
+]
