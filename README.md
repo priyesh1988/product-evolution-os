@@ -373,16 +373,6 @@ This makes it useful not just as analytics, but as a **decisioning layer for pro
 
 ---
 
-## Roadmap ideas
-- real connector integrations for Mixpanel, Amplitude, Zendesk, Jira, Salesforce
-- LLM-powered PRD generation from improvement recommendations
-- cohort-aware simulation
-- release gating based on predicted user harm
-- dashboard UI with before/after executive views
-- model retraining from release outcomes
-
----
-
 ## License
 
 All Rights Reserved.
